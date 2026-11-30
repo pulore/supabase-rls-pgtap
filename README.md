@@ -1,6 +1,6 @@
 # Testing Supabase RLS policies with pgTAP: a runnable example
 
-The example behind Pulore's guide to testing Supabase RLS policies with pgTAP, locally and in CI. It's the database of Acme, a made-up client portal for small studios: a schema with deliberate row level security (RLS) holes, the migration that fixes them, and the pgTAP tests that tell the two apart. Every person and company in it is invented, and every address is on example.com.
+The example behind [Pulore's guide to testing Supabase RLS policies with pgTAP](https://pulore.com/blog/test-supabase-rls-policies), locally and in CI. It's the database of Acme, a made-up client portal for small studios: a schema with deliberate row level security (RLS) holes, the migration that fixes them, and the pgTAP tests that tell the two apart. Every person and company in it is invented, and every address is on example.com.
 
 The tests need only Postgres, so there's no app to build.
 
